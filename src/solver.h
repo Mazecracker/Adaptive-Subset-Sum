@@ -6,7 +6,6 @@
 
 namespace FastSubsetSum 
 {
-	//TODO: API explanation
 
 	bool solve(std::vector<int>& nums, int target);
 	bool subsetSum_HybridHeuristic(std::vector<int>& sortedList, int target, int start, int end);
