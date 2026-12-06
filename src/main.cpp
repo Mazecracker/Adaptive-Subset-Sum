@@ -2,6 +2,7 @@
 #include <vector>
 #include <chrono>
 #include <random>
+#include <algorithm>
 #include "solver.h"
 using namespace std;
 using namespace FastSubsetSum;
