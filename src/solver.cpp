@@ -6,6 +6,10 @@ const int TARGET_THRESHOLD = 10000;
 
 int GCD(int x, int y)
 {
+	if (x == 0)
+		return y;
+	if (y == 0)
+		return x;
 	if (x > y)
 	{
 		int temp = x;
@@ -73,7 +77,7 @@ namespace FastSubsetSum {
 		
 		//Decision 1: If target is small enough, directly go to dp.
 		if (target <= TARGET_THRESHOLD)
-			return subsetSumDP(sortedList, start, end, target);
+			return subsetSumDP(sortedList, target, start, end);
 
 		//Decision 2: If target is big and n is not too big, yet not small enough for direct DFS
 		int len = end - start + 1;
@@ -241,6 +245,8 @@ namespace FastSubsetSum {
 	//The final router.
 	bool solve(vector<int>& nums, int target)
 	{
+		if (target == 0)
+			return true;
 		vector<int> clean_nums = nums;
 		sort(clean_nums.begin(), clean_nums.end());
 
